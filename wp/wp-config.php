@@ -2,6 +2,7 @@
 define( 'MYSQL_CLIENT_FLAGS', MYSQLI_CLIENT_SSL | MYSQLI_CLIENT_SSL_DONT_VERIFY_SERVER_CERT );
 define( 'WP_DEBUG', false );
 define( 'WP_DEBUG_DISPLAY', false );
+define( 'MYSQL_CLIENT_FLAGS', MYSQLI_CLIENT_SSL );
 /**
  * The base configuration for WordPress
  *
