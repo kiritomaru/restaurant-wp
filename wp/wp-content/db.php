@@ -3,6 +3,7 @@
 class WPDB_TLS extends wpdb {
     public function db_connect( $allow_bail = true ) {
         $this->is_mysql = true;
+        mysqli_report( MYSQLI_REPORT_OFF );
         $this->dbh = mysqli_init();
 
         $host   = $this->dbhost;
