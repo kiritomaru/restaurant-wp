@@ -1,5 +1,7 @@
 <?php
 define( 'MYSQL_CLIENT_FLAGS', MYSQLI_CLIENT_SSL_DONT_VERIFY_SERVER_CERT );
+define( 'WP_DEBUG', true );
+define( 'WP_DEBUG_DISPLAY', true );
 /**
  * The base configuration for WordPress
  *
@@ -98,8 +100,7 @@ $table_prefix = isset($_ENV['TABLE_PREFIX']) ? $_ENV['TABLE_PREFIX'] : 'wp_';
  *
  * @link https://wordpress.org/documentation/article/debugging-in-wordpress/
  */
-define( 'WP_DEBUG', true );
-define( 'WP_DEBUG_DISPLAY', true );
+
 
 /* Add any custom values between this line and the "stop editing" line. */
 
