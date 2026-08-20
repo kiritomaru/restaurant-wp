@@ -1,4 +1,5 @@
 <?php
+define( 'MYSQL_CLIENT_FLAGS', MYSQLI_CLIENT_SSL_DONT_VERIFY_SERVER_CERT );
 /**
  * The base configuration for WordPress
  *
